@@ -1,0 +1,17 @@
+server:
+  - name: ubuntu1
+    user: root
+    password: root
+    host: localhost:2201
+  - name: ubuntu2
+    user: root
+    password: root
+    host: localhost:2202
+  - name: ubuntu3
+    user: root
+    password: root
+    host: localhost:2203
+  - name: ubuntu4
+    user: root
+    password: root
+    host: localhost:2204

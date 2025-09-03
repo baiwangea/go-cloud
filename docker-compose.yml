@@ -1,0 +1,83 @@
+services:
+  ubuntu1:
+    image: ubuntu:20.04
+    container_name: ubuntu1
+    hostname: ubuntu1
+    networks:
+      default:
+        ipv4_address: 172.19.0.2
+    tty: true
+    stdin_open: true
+    volumes:
+      - /Users/cluo/code/shell:/home/shell
+    ports:
+      - "2201:22"
+    expose:
+      - "22"
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+  ubuntu2:
+    image: ubuntu:20.04
+    container_name: ubuntu2
+    hostname: ubuntu2
+    networks:
+      default:
+        ipv4_address: 172.19.0.3
+    tty: true
+    stdin_open: true
+    volumes:
+      - /Users/cluo/code/shell:/home/shell
+    ports:
+      - "2202:22"
+    expose:
+      - "22"
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+  ubuntu3:
+    image: ubuntu:20.04
+    container_name: ubuntu3
+    hostname: ubuntu3
+    networks:
+      default:
+        ipv4_address: 172.19.0.4
+    tty: true
+    stdin_open: true
+    volumes:
+      - /Users/cluo/code/shell:/home/shell
+    ports:
+      - "2203:22"
+    expose:
+      - "22"
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+  ubuntu4:
+    image: ubuntu:20.04
+    container_name: ubuntu4
+    hostname: ubuntu4
+    networks:
+      default:
+        ipv4_address: 172.19.0.5
+    tty: true
+    stdin_open: true
+    volumes:
+      - /Users/cluo/code/shell:/home/shell
+    ports:
+      - "2204:22"
+    expose:
+      - "22"
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+networks:
+  default:
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 172.19.0.0/16
